@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "汉语 · Уроки 1–18",
+  "short_name": "汉语 1–18",
+  "description": "Карточки, тест и письмо по учебнику Developing Chinese, уроки 1–18.",
+  "lang": "ru",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#09142b",
+  "theme_color": "#09142b",
+  "categories": ["education"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
